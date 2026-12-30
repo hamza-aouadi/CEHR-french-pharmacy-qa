@@ -16,7 +16,7 @@ drive.mount('/content/drive')
 !python -u /content/CEHR_End_to_End.zip full
 ```
 
-The same command resumes after a disconnect. Reconnect Drive and upload the identical ZIP if /content was reset. Only run one writer at a time. Output is under MyDrive/FQA_research/CEHR_package. Keep this directory private because the new run stores question text, answers, passages and model outputs. Check storage before a long run. Model downloads and Wikipedia shards use temporary runtime storage. Repeated Colab sessions may be necessary. No training or proprietary API key is required. Access to public Hugging Face repositories and a compatible PyTorch CUDA runtime is required for live runs.
+The same command resumes after a disconnect. Reconnect Drive and upload the identical ZIP if /content was reset. Only run one writer at a time. Output is under MyDrive/FQA_research/CEHR_package. Check storage before a long run. Model downloads and Wikipedia shards use temporary runtime storage. Repeated Colab sessions may be necessary. No training or proprietary API key is required. Access to public Hugging Face repositories and a compatible PyTorch CUDA runtime is required for live runs.
 
 | Mode | Input and output |
 |---|---|
